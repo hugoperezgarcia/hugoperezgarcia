@@ -1,4 +1,4 @@
-#Soy Hugo Pérez
+# Soy Hugo Pérez
 
 Desarrollador web con experiencia en backend y frontend, y especializado en Inteligencia Artificial y análisis de datos.  
 Trabajo con tecnologías como Java, React, Python, scikit-learn, TensorFlow y Spark.  
