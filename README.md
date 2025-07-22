@@ -7,4 +7,4 @@ Trabajo con tecnologías como Java, React, Python, scikit-learn, TensorFlow y Sp
 - DAW (Desarrollo de Aplicaciones Web)
 - Máster de Especialización en IA y Big Data – CIDEAD
 
-🔧 Actualmente trabajando en nuevos proyectos de IA aplicada y visualización de datos.
+Actualmente trabajando en nuevos proyectos de IA aplicada y visualización de datos.
