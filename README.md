@@ -1,10 +1,8 @@
 # Soy Hugo Pérez
 
-Desarrollador web con experiencia en backend y frontend, y especializado en Inteligencia Artificial y análisis de datos.  
-Trabajo con tecnologías como Java, React, Python, scikit-learn, TensorFlow y Spark.  
+Ingeniero de Datos en Bluetab, an IBM Company.
+Ex-Desarrollador web con experiencia en backend y frontend.  
 
 🎓 Formación:
-- DAW (Desarrollo de Aplicaciones Web)
 - Máster de Especialización en IA y Big Data – CIDEAD
-
-Actualmente trabajando en nuevos proyectos de IA aplicada y visualización de datos.
+- DAW (Desarrollo de Aplicaciones Web)
